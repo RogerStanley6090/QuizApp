@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "842804242274",
+    "project_id": "iscg7424assignment2-dbd95",
+    "storage_bucket": "iscg7424assignment2-dbd95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842804242274:android:cfa30e48ca1d68acd46e3b",
+        "android_client_info": {
+          "package_name": "com.student.exercisesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbuPYk4Y2GDzrrGuj4gp6XDrE87CtOAis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842804242274:android:a8915ab2ac8db94dd46e3b",
+        "android_client_info": {
+          "package_name": "com.student.quizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbuPYk4Y2GDzrrGuj4gp6XDrE87CtOAis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
